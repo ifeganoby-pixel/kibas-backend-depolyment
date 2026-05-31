@@ -42,7 +42,7 @@ document.getElementById("contactForm").addEventListener("submit", async (e) => {
   const email = document.getElementById("email").value;
   const message = document.getElementById("message").value;
 
-  const response = await fetch("http://localhost:5000/contact", {
+  const response = await fetch("https://kibas-backend-depolyment-1.onrender.com/contact", {
     method: "POST",
     headers: {
       "Content-Type": "application/json"
